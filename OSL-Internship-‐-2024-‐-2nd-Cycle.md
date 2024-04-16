@@ -1,5 +1,10 @@
 # Sugar
 
+- **License**: BSD 3 Clause: https://github.com/osl-incubator/sugar/blob/main/LICENSE
+- **Code of Conduct**: https://github.com/osl-incubator/sugar/blob/main/CODE_OF_CONDUCT.md
+
+---
+
 ## Project Idea 1: Create TUI for Sugar Using Textual
 
 ### Abstract
@@ -52,16 +57,6 @@ capabilities in building modern, interactive TUIs.
 5. **Documentation and Examples:** Creating comprehensive documentation and
    usage examples to assist users in leveraging the new TUI.
 
-**Expected Outcomes:**
-
-### License
-
-BSD 3 Clause: https://github.com/osl-incubator/sugar/blob/main/LICENSE
-
-### Code of Conduct
-
-https://github.com/osl-incubator/sugar/blob/main/CODE_OF_CONDUCT.md
-
 ### Current State
 
 Sugar is already published on pypi and conda-forge, and currently works on top
@@ -88,7 +83,7 @@ of docker compose v2.
     - ssh
     - YAML
 - Expected Time: 350 hours
-- Potential Mentor(s): Ivan Ogasawara, Luis Gago
+- Potential Mentor(s): Ivan Ogasawara
 
 ### References
 
@@ -137,14 +132,6 @@ to maintain its user-friendly and flexible nature. The project offers interns an
 opportunity to contribute to a tool that simplifies and organizes container
 stacks, making the life of developers and system administrators easier.
 
-### License
-
-BSD 3 Clause: https://github.com/osl-incubator/sugar/blob/main/LICENSE
-
-### Code of Conduct
-
-https://github.com/osl-incubator/sugar/blob/main/CODE_OF_CONDUCT.md
-
 ### Current State
 
 Sugar is already published on pypi and conda-forge, and currently works on top
@@ -172,7 +159,7 @@ of docker compose v2.
     - ssh
     - YAML
   - Expected Time: 350 hours
-- Potential Mentor(s): Ivan Ogasawara, Luis Gago
+- Potential Mentor(s): Ivan Ogasawara
 
 ### References
 
