@@ -53,7 +53,7 @@ capabilities in building modern, interactive TUIs.
    including menus and panels.
 3. **Feature Implementation:** Developing the core functionalities - group
    selection, service management, log viewing, and displaying service details.
-4. **Testing and Refinement:** Rigorous testing of the TUI for usability,
+4. **Testing and Refinement:** Testing of the TUI for usability,
    performance, and compatibility with existing Sugar functionalities.
 5. **Documentation and Examples:** Creating comprehensive documentation and
    usage examples to assist users in leveraging the new TUI.
@@ -77,23 +77,23 @@ of docker compose v2.
 ### Details
 
 - Prerequisites:
-    - Python
-    - Object-oriented programming (OOP)
-    - docker compose
-    - ansible
-    - ssh
-    - YAML
+  - **Hard Skills:**
+    - Python (intermediate to advanced level)
+    - Docker (basic level)
+    - Command-line interface development (basic level)
+    - JSON schema understanding
+  - **Soft Skills:**
+    - Problem-solving
+    - Code documentation
+    - Collaboration through GitHub
 - Duration: 350 hours
 - Complexity: Medium
 - Potential Mentor(s): Ivan Ogasawara, Sandro Loch
 
 ### References
 
-- https://dev.to/rimelek/ansible-playbook-and-ssh-keys-33bo
 - https://docs.docker.com/compose/
-- https://realpython.com/python3-object-oriented-programming/
-- https://www.mkdocs.org/
-- https://squidfunk.github.io/mkdocs-material/
+- https://textual.textualize.io/
 
 ---
 
