@@ -83,7 +83,8 @@ of docker compose v2.
     - ansible
     - ssh
     - YAML
-- Expected Time: 350 hours
+- Duration: 350 hours
+- Complexity: Medium
 - Potential Mentor(s): Ivan Ogasawara, Sandro Loch
 
 ### References
@@ -101,14 +102,6 @@ of docker compose v2.
 ### Abstract
 
 The goal of this project is to extend the Sugar library with Docker Swarm support. This enhancement will enable Sugar users to manage Docker Swarm clusters directly through Sugar’s command-line interface (CLI). By adding commands for initializing, joining, creating, scaling, updating, and inspecting Swarm services, the project aims to streamline container orchestration workflows for developers.
-
-### License
-
-MIT License: [LICENSE](https://github.com/osl-incubator/sugar/blob/main/LICENSE)
-
-### Code of Conduct
-
-[Code of Conduct](https://github.com/osl-incubator/sugar/blob/main/CODE_OF_CONDUCT.md)
 
 ### Current State
 
@@ -152,7 +145,7 @@ MIT License: [LICENSE](https://github.com/osl-incubator/sugar/blob/main/LICENSE)
     - Problem-solving
     - Code documentation
     - Collaboration through GitHub
-- Duration: 175 hours
+- Duration: 350 hours
 - Complexity: Medium
 - Potential Mentor(s): Ivan Ogasawara, Sandro Loch
 
