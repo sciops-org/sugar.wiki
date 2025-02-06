@@ -84,7 +84,7 @@ of docker compose v2.
     - ssh
     - YAML
 - Expected Time: 350 hours
-- Potential Mentor(s): Ivan Ogasawara
+- Potential Mentor(s): Ivan Ogasawara, Sandro Loch
 
 ### References
 
@@ -96,76 +96,67 @@ of docker compose v2.
 
 ---
 
-## Project Idea 2: Enhancing Sugar with Deployment Capabilities
+## Project Idea 2: Add Docker Swarm Support to Sugar
 
 ### Abstract
 
-The primary objective of this project is to augment Sugar, a container
-management tool, with comprehensive deployment capabilities. Sugar simplifies
-the usage of container orchestration tools like Docker Compose by centralizing
-configurations and streamlining command-line options. The proposed enhancement
-aims to incorporate a deployment module into Sugar's existing framework,
-allowing for seamless deployment processes alongside container management.
+The goal of this project is to extend the Sugar library with Docker Swarm support. This enhancement will enable Sugar users to manage Docker Swarm clusters directly through Sugar’s command-line interface (CLI). By adding commands for initializing, joining, creating, scaling, updating, and inspecting Swarm services, the project aims to streamline container orchestration workflows for developers.
 
-The core idea is to integrate a new configuration section within Sugar's
-configuration file, dedicated to deployment settings. This section would specify
-various deployment parameters such as server details, credentials, file paths,
-and environment variables. By leveraging Ansible as a backend library (not just
-its CLI), the deployment process can achieve greater flexibility and
-adaptability to different environments.
+### License
 
-This enhancement proposes the introduction of a new class, potentially named
-`SugarDeployment`, which would integrate into Sugar’s existing plugin system.
-This class would handle the deployment logic, interpreting the
-deployment-specific configuration and executing necessary actions. Users would
-interact with this functionality through a simple command like `sugar deploy`,
-following Sugar's philosophy of simplicity and ease of use.
+MIT License: [LICENSE](https://github.com/osl-incubator/sugar/blob/main/LICENSE)
 
-The project will involve working on aspects such as:
+### Code of Conduct
 
-- Designing and implementing the `SugarDeployment` class.
-- Integrating Ansible library to handle deployment tasks.
-- Defining and parsing new configuration schema for deployment settings.
-- Ensuring compatibility and integration with existing Sugar functionalities.
-
-This enhancement not only aims to add deployment capabilities to Sugar but also
-to maintain its user-friendly and flexible nature. The project offers interns an
-opportunity to contribute to a tool that simplifies and organizes container
-stacks, making the life of developers and system administrators easier.
+[Code of Conduct](https://github.com/osl-incubator/sugar/blob/main/CODE_OF_CONDUCT.md)
 
 ### Current State
 
-Sugar is already published on pypi and conda-forge, and currently works on top
-of docker compose v2.
+- Sugar currently provides functionalities for Docker Compose, but it lacks support for Docker Swarm. The CLI is modular, making it a good foundation for adding Swarm-specific commands. The existing `compose_ext.py` module can serve as a reference for implementing the new Swarm extension.
 
 ### Tasks
 
-- https://github.com/osl-incubator/sugar/issues/85
+- [Add support for Docker Swarm](https://github.com/osl-incubator/sugar/issues/126)
 
 ### Expected Outcomes
 
-- The Deployment of a docker stack on a remote server using `sugar deploy`
-  command.
-- The update of the documentation
-- The creation of a blog post
-- Tests for this new feature on CI
+- Implementation of new Sugar commands for Docker Swarm:
+  - `sugar swarm init` - Initialize a swarm
+  - `sugar swarm join` - Join a swarm as a node and/or manager
+  - `sugar swarm create` - Create a new service
+  - `sugar swarm inspect` - Display detailed information on one or more services
+  - `sugar swarm logs` - Fetch logs of a service or task
+  - `sugar swarm ls` - List services
+  - `sugar swarm ps` - List the tasks of one or more services
+  - `sugar swarm rm` - Remove one or more services
+  - `sugar swarm rollback` - Revert changes to a service's configuration
+  - `sugar swarm scale` - Scale one or multiple replicated services
+  - `sugar swarm update` - Update a service
+- Updates to the following files:
+  - `src/sugar/cli.py`
+  - `src/sugar/schema.json`
+  - `src/sugar/core.py`
+- Creation of a new extension file:
+  - `src/sugar/extensions/swarm.py`
+- Comprehensive documentation and tests for all new commands.
 
 ### Details
 
 - Prerequisites:
-    - Python
-    - Object-oriented programming (OOP)
-    - docker compose
-    - ansible
-    - ssh
-    - YAML
-  - Expected Time: 350 hours
-- Potential Mentor(s): Ivan Ogasawara
+  - **Hard Skills:**
+    - Python (intermediate to advanced level)
+    - Docker and Docker Swarm (basic level)
+    - Command-line interface development (basic level)
+    - JSON schema understanding
+  - **Soft Skills:**
+    - Problem-solving
+    - Code documentation
+    - Collaboration through GitHub
+- Duration: 175 hours
+- Complexity: Medium
+- Potential Mentor(s): Ivan Ogasawara, Sandro Loch
 
 ### References
 
-- https://dev.to/rimelek/ansible-playbook-and-ssh-keys-33bo
-- https://docs.docker.com/compose/
-- https://realpython.com/python3-object-oriented-programming/
-- https://www.mkdocs.org/
-- https://squidfunk.github.io/mkdocs-material/
+- [Docker Swarm Overview](https://docs.docker.com/engine/swarm/)
+- [Sugar Repository](https://github.com/osl-incubator/sugar)
