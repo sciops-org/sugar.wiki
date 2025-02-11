@@ -88,7 +88,7 @@ of docker compose v2.
     - Collaboration through GitHub
 - Duration: 350 hours
 - Complexity: Medium
-- Potential Mentor(s): Ivan Ogasawara, Luis Casas, Sandro Loch
+- Potential Mentor(s): Ivan Ogasawara, Luis Casas, Sandro Loch, Felipe Paes
 
 ### References
 
@@ -147,7 +147,7 @@ The goal of this project is to extend the Sugar library with Docker Swarm suppor
     - Collaboration through GitHub
 - Duration: 350 hours
 - Complexity: Medium
-- Potential Mentor(s): Ivan Ogasawara, Luis Casas, Sandro Loch
+- Potential Mentor(s): Ivan Ogasawara, Luis Casas, Sandro Loch, Felipe Paes
 
 ### References
 
